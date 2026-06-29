@@ -12,6 +12,7 @@ import WabiSabi from './components/WabiSabi'
 import Community from './components/Community'
 import PracticalTips from './components/PracticalTips'
 import Footer from './components/Footer'
+import RigiProvider from './components/RigiProvider'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -30,21 +31,23 @@ export default function App() {
 
   return (
     <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-      <div ref={mainRef} className="relative">
-        <div className="noise-overlay" />
-        <Navbar />
-        <main>
-          <Hero />
-          <WhatIsIkigai />
-          <VennDiagram />
-          <TenRules />
-          <FlowState />
-          <WabiSabi />
-          <Community />
-          <PracticalTips />
-        </main>
-        <Footer />
-      </div>
+      <RigiProvider>
+        <div ref={mainRef} className="relative">
+          <div className="noise-overlay" />
+          <Navbar />
+          <main>
+            <Hero />
+            <WhatIsIkigai />
+            <VennDiagram />
+            <TenRules />
+            <FlowState />
+            <WabiSabi />
+            <Community />
+            <PracticalTips />
+          </main>
+          <Footer />
+        </div>
+      </RigiProvider>
     </ThemeProvider>
   )
 }
