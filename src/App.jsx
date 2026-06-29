@@ -13,6 +13,7 @@ import Community from './components/Community'
 import PracticalTips from './components/PracticalTips'
 import Footer from './components/Footer'
 import RigiProvider from './components/RigiProvider'
+import RigiDemo from './components/RigiDemo'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -34,6 +35,7 @@ export default function App() {
       <RigiProvider>
         <div ref={mainRef} className="relative">
           <div className="noise-overlay" />
+          <RigiDemo />
           <Navbar />
           <main>
             <Hero />

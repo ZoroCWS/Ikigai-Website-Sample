@@ -243,6 +243,58 @@ html.lenis, html.lenis body {
   scroll-behavior: auto !important;
 }
 
+/* Rigi Demo Styles */
+.rigi-highlight {
+  position: relative;
+  display: inline;
+  border-radius: 3px;
+  transition: background-color 0.2s ease, color 0.3s ease;
+  cursor: default;
+}
+
+.rigi-badge {
+  position: absolute;
+  top: -14px;
+  left: 0;
+  font-size: 9px;
+  font-family: monospace;
+  background: #E76F51;
+  color: white;
+  padding: 1px 4px;
+  border-radius: 3px;
+  line-height: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  z-index: 10;
+  white-space: nowrap;
+}
+
+.rigi-highlight:hover .rigi-badge {
+  opacity: 1;
+}
+
+.rigi-toolbar {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9998;
+  background: rgba(26, 26, 46, 0.92);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 10px 20px;
+  color: #FAF3E0;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  white-space: nowrap;
+}
+
+.rigi-toolbar button:hover {
+  background: rgba(255, 255, 255, 0.25) !important;
+}
+
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
